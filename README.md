@@ -7,6 +7,8 @@ mcp.json
 go build
 ```
 
+## VSCode
+
 ```json
 {
   "servers": {
@@ -24,5 +26,27 @@ go build
     }
   },
   "inputs": []
+}
+```
+
+## Opencode
+
+```json
+{
+  "mcp": {
+    "go-mysql-mcp": {
+      "type": "local",
+      "command": ["/absolute/path/to/mcp/server/go-mysql-mcp"],
+      "args": [],
+      "environment": {
+        "USER_DATABASE": "user",
+        "PASSWORD_DATABASE": "password",
+        "HOST_DATABASE": "host",
+        "PORT_DATABASE": "post",
+        "NAME_DATABASE": "database"
+      },
+      "enabled": true
+    }
+  }
 }
 ```
